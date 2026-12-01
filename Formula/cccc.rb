@@ -3,30 +3,25 @@ class Cccc < Formula
   homepage "https://github.com/moznion/cccc"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/yofriadi/homebrew-tap/releases/download/cccc-1.8.3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "c40964fba16b04e48f99501a433c1487956cbdf8c68310ec2e93666bcd461393"
-  end
-
   on_macos do
     on_arm do
-      url "https://github.com/moznion/cccc/releases/download/v1.8.3/cccc-v1.8.3-aarch64-apple-darwin.tar.gz"
-      sha256 "838c487bd646b8223f89b22d2d6da34ee8972bf4d17d4abfe8726b30f3fdae89"
+      url "https://github.com/moznion/cccc/releases/download/v1.10.2/cccc-v1.10.2-aarch64-apple-darwin.tar.gz"
+      sha256 "b4b4a3cedc74b6bb23bda7f07e6da2623ee7b233fdce316be7d3f9bb0909439f"
     end
     on_intel do
-      url "https://github.com/moznion/cccc/releases/download/v1.8.3/cccc-v1.8.3-x86_64-apple-darwin.tar.gz"
-      sha256 "0cc75222bef2b5d730012401c73cd09492f18e2ad1423645415447281a561abd"
+      url "https://github.com/moznion/cccc/releases/download/v1.10.2/cccc-v1.10.2-x86_64-apple-darwin.tar.gz"
+      sha256 "26bc81e20ca7dbcbded1ec8846b3df62f93a4d678d18291296af80421537619b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/moznion/cccc/releases/download/v1.8.3/cccc-v1.8.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8aad9b34f398f32cafb2825dc2e7d68ab2dea51bd00e1bec1d2fb8370c8506f2"
+      url "https://github.com/moznion/cccc/releases/download/v1.10.2/cccc-v1.10.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "6c69475ddbc5bcde34d22ea6d44c724668581b72980a0281c60408e4019c34c4"
     end
     on_intel do
-      url "https://github.com/moznion/cccc/releases/download/v1.8.3/cccc-v1.8.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9596a70e920ca9fd22ea541b773c2ddc6a63af4390da8864ebdfbcdc5949aa97"
+      url "https://github.com/moznion/cccc/releases/download/v1.10.2/cccc-v1.10.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "acb6affdb32aadb5ed99e9fabb93bde07e1ada88b9040fd8e199b8aa85d5ab3a"
     end
   end
 
